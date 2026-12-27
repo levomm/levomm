@@ -1,4 +1,0 @@
-interface:
-  display_name: "ARTEX Red Team Review"
-  short_description: "Review ARTEX security, scope, isolation and evidence"
-  brand_color: "#B52222"
